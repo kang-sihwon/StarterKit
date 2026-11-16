@@ -1,0 +1,305 @@
+{
+  "checkedOn": "2026-11-15",
+  "scope": "Repository trees, READMEs, and selected workflow sources; not an exhaustive audit of every skill or runtime.",
+  "video": {
+    "url": "https://www.youtube.com/watch?v=nTwbveOwuS4&t=317s",
+    "transcript": "Korean automatic captions; framing only, repositories are primary"
+  },
+  "sources": [
+    {
+      "repo": "obra/superpowers",
+      "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "date": "2026-11-03T22:17:07Z",
+      "reviewedFiles": [
+        {
+          "path": "skills/brainstorming/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/brainstorming/SKILL.md"
+        },
+        {
+          "path": "skills/writing-plans/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-plans/SKILL.md"
+        },
+        {
+          "path": "skills/systematic-debugging/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/systematic-debugging/SKILL.md"
+        },
+        {
+          "path": "skills/test-driven-development/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/test-driven-development/SKILL.md"
+        },
+        {
+          "path": "skills/verification-before-completion/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/verification-before-completion/SKILL.md"
+        },
+        {
+          "path": "skills/receiving-code-review/SKILL.md",
+          "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/receiving-code-review/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "mattpocock/skills",
+      "sha": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+      "date": "2026-11-12T08:42:38Z",
+      "reviewedFiles": [
+        {
+          "path": "skills/engineering/domain-modeling/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/domain-modeling/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/codebase-design/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/codebase-design/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/diagnosing-bugs/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/diagnosing-bugs/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/wayfinder/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/wayfinder/SKILL.md"
+        },
+        {
+          "path": "skills/engineering/code-review/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/code-review/SKILL.md"
+        },
+        {
+          "path": "skills/productivity/writing-for-agents/SKILL.md",
+          "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/productivity/writing-for-agents/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "addyosmani/agent-skills",
+      "sha": "39b723ceebf81474d0557c1fecd01eddab585563",
+      "date": "2026-11-14T04:33:55Z",
+      "reviewedFiles": [
+        {
+          "path": "skills/constraint-driven-development/SKILL.md",
+          "url": "https://github.com/addyosmani/agent-skills/blob/39b723ceebf81474d0557c1fecd01eddab585563/skills/constraint-driven-development/SKILL.md"
+        },
+        {
+          "path": "skills/incremental-implementation/SKILL.md",
+          "url": "https://github.com/addyosmani/agent-skills/blob/39b723ceebf81474d0557c1fecd01eddab585563/skills/incremental-implementation/SKILL.md"
+        },
+        {
+          "path": "skills/source-driven-development/SKILL.md",
+          "url": "https://github.com/addyosmani/agent-skills/blob/39b723ceebf81474d0557c1fecd01eddab585563/skills/source-driven-development/SKILL.md"
+        },
+        {
+          "path": "skills/doubt-driven-development/SKILL.md",
+          "url": "https://github.com/addyosmani/agent-skills/blob/39b723ceebf81474d0557c1fecd01eddab585563/skills/doubt-driven-development/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "cursor/plugins",
+      "sha": "bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7",
+      "date": "2026-11-15T03:36:17Z",
+      "reviewedFiles": [
+        {
+          "path": "pstack/skills/architect/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/architect/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/blast-radius/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/blast-radius/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/benchmark-checklist/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/benchmark-checklist/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/correct/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/correct/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/create-verification-skill/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/create-verification-skill/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/maintain-verification-skill/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/maintain-verification-skill/SKILL.md"
+        },
+        {
+          "path": "pstack/skills/create-formal-verification-skill/SKILL.md",
+          "url": "https://github.com/cursor/plugins/blob/bf0c7cd80abdbf7fe47b634978a7d1b4071f71a7/pstack/skills/create-formal-verification-skill/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "garrytan/gstack",
+      "sha": "0326b144af36676d599dcf63a9fad9a870d22ed6",
+      "date": "2026-11-15T02:31:11Z",
+      "reviewedFiles": [
+        {
+          "path": "office-hours/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/office-hours/SKILL.md"
+        },
+        {
+          "path": "plan-eng-review/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/plan-eng-review/SKILL.md"
+        },
+        {
+          "path": "plan-design-review/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/plan-design-review/SKILL.md"
+        },
+        {
+          "path": "review/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/review/SKILL.md"
+        },
+        {
+          "path": "qa-only/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/qa-only/SKILL.md"
+        },
+        {
+          "path": "test-audit/SKILL.md",
+          "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/test-audit/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "anthropics/claude-plugins-official",
+      "sha": "b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6",
+      "date": "2026-11-14T00:41:08Z",
+      "reviewedFiles": [
+        {
+          "path": "plugins/feature-dev/commands/feature-dev.md",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6/plugins/feature-dev/commands/feature-dev.md"
+        },
+        {
+          "path": "plugins/feature-dev/agents/code-explorer.md",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6/plugins/feature-dev/agents/code-explorer.md"
+        },
+        {
+          "path": "plugins/feature-dev/agents/code-architect.md",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6/plugins/feature-dev/agents/code-architect.md"
+        },
+        {
+          "path": "plugins/feature-dev/agents/code-reviewer.md",
+          "url": "https://github.com/anthropics/claude-plugins-official/blob/b5b01ac4f889fec0c4c6bb89f27ca7c8574473f6/plugins/feature-dev/agents/code-reviewer.md"
+        }
+      ]
+    },
+    {
+      "repo": "github/spec-kit",
+      "sha": "2ee2b1e8005905db05f5717300a469b3068b908f",
+      "date": "2026-11-12T16:30:46Z",
+      "reviewedFiles": [
+        {
+          "path": "templates/commands/specify.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/specify.md"
+        },
+        {
+          "path": "templates/commands/clarify.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/clarify.md"
+        },
+        {
+          "path": "templates/commands/plan.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/plan.md"
+        },
+        {
+          "path": "templates/commands/tasks.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/tasks.md"
+        },
+        {
+          "path": "templates/commands/analyze.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/analyze.md"
+        },
+        {
+          "path": "templates/commands/converge.md",
+          "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/converge.md"
+        }
+      ]
+    }
+  ],
+  "followupReview": {
+    "date": "2026-11-15",
+    "scope": "Additional selected sections at the original pinned commits",
+    "sources": [
+      {
+        "repo": "obra/superpowers",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7",
+        "files": [
+          {
+            "path": "skills/using-git-worktrees/SKILL.md",
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/using-git-worktrees/SKILL.md"
+          },
+          {
+            "path": "skills/finishing-a-development-branch/SKILL.md",
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/finishing-a-development-branch/SKILL.md"
+          },
+          {
+            "path": "skills/writing-skills/SKILL.md",
+            "url": "https://github.com/obra/superpowers/blob/22f0b463e7a5e579904dd6211a520321035526f7/skills/writing-skills/SKILL.md"
+          }
+        ]
+      },
+      {
+        "repo": "garrytan/gstack",
+        "sha": "0326b144af36676d599dcf63a9fad9a870d22ed6",
+        "files": [
+          {
+            "path": "retro/sections/report-format.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/retro/sections/report-format.md"
+          }
+        ]
+      },
+      {
+        "repo": "mattpocock/skills",
+        "sha": "5863806dd4e15c63174bee4e7515a4256792ecfa",
+        "files": [
+          {
+            "path": "skills/engineering/retro/SKILL.md",
+            "url": "https://github.com/mattpocock/skills/blob/5863806dd4e15c63174bee4e7515a4256792ecfa/skills/engineering/retro/SKILL.md"
+          }
+        ]
+      },
+      {
+        "repo": "github/spec-kit",
+        "sha": "2ee2b1e8005905db05f5717300a469b3068b908f",
+        "files": [
+          {
+            "path": "templates/commands/checklist.md",
+            "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/checklist.md"
+          },
+          {
+            "path": "templates/commands/constitution.md",
+            "url": "https://github.com/github/spec-kit/blob/2ee2b1e8005905db05f5717300a469b3068b908f/templates/commands/constitution.md"
+          }
+        ]
+      }
+    ]
+  },
+  "sixBundleReview": {
+    "date": "2026-11-15",
+    "scope": "Recompare selected original pinned sources for six bundles excluding Superpowers; three read-only reviewers and coordinator; related core sections, not all runtime code.",
+    "additionalSources": [
+      {
+        "repo": "garrytan/gstack",
+        "sha": "0326b144af36676d599dcf63a9fad9a870d22ed6",
+        "files": [
+          {
+            "path": "office-hours/sections/phase-2a-startup-diagnostic.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/office-hours/sections/phase-2a-startup-diagnostic.md"
+          },
+          {
+            "path": "office-hours/sections/phase-2b-builder-brainstorm.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/office-hours/sections/phase-2b-builder-brainstorm.md"
+          },
+          {
+            "path": "office-hours/sections/design-and-handoff.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/office-hours/sections/design-and-handoff.md"
+          },
+          {
+            "path": "plan-design-review/sections/review-sections.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/plan-design-review/sections/review-sections.md"
+          },
+          {
+            "path": "plan-eng-review/sections/review-sections.md",
+            "url": "https://github.com/garrytan/gstack/blob/0326b144af36676d599dcf63a9fad9a870d22ed6/plan-eng-review/sections/review-sections.md"
+          }
+        ]
+      }
+    ]
+  }
+}

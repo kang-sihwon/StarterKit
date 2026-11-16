@@ -1,0 +1,4 @@
+# Project-specific overrides only.
+# Intentionally empty: inherit the host model, permissions and sandbox.
+# Add verified MCP definitions only when this project needs them.
+# Do not copy credentials or another machine's server paths.
