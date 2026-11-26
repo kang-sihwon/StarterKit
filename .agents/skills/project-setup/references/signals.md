@@ -16,7 +16,7 @@
 | 분야 | 신호 | 1순위 후보 | 조건·위험 |
 |---|---|---|---|
 | 코드 | `package.json`, `pyproject.toml`, `Cargo.toml`, `go.mod`, `*.csproj` | 기존 테스트·린트 명령, 버전별 공식 문서 도구, 공식 마켓의 언어 서버 플러그인 | 이미 있는 도구 우선 |
-| 문서 | `*.docx`, `*.pptx`, `*.xlsx`, `*.pdf`, 원고 폴더 | anthropics `document-skills`(docx·pdf·pptx·xlsx), Codex 번들 문서 플러그인 | 폴더별 LICENSE 확인. 사용할 화면(앱 / CLI)의 Claude 스킬 목록이나 `codex plugin list`에 이미 있으면 `reuse`, 없는 화면이 있을 때만 폴더 복사([reuse 기준](plan-template.md#reuse의-출처와-검증)). 스크립트로 문서를 만들 계획일 때만 라이브러리를 고정 파일로 추가 |
+| 문서 | `*.docx`, `*.pptx`, `*.xlsx`, `*.pdf`, 원고 폴더 | anthropics `document-skills`(docx·pdf·pptx·xlsx), Codex 번들 문서 플러그인 | 폴더별 LICENSE 확인. 사용할 화면(앱 / CLI)의 Claude 스킬 목록이나 `codex plugin list`에 이미 있으면 `reuse`, 없는 화면이 있을 때만 폴더 복사([reuse 기준](plan-template.md#reuse의-출처와-검증)). 스크립트로 문서를 만들 계획일 때만 라이브러리를 고정 파일로 추가. Claude 문서 스킬은 새 문서 생성에 Node `docx`·`pptxgenjs`를, 변환·재계산·미리보기에 LibreOffice를 쓴다(2026-11-26 스킬 본문 기준, 실행 시 재확인) |
 | 문서(HWP) | `*.hwp`, `*.hwpx`, 한국 공공 문서 | NomaDamas/k-skill의 개별 스킬(고정 커밋) | 텔레메트리·외부 프록시 여부 확인 |
 | 게임(Unreal) | `*.uproject`, `Source/`, `Content/` | Epic Unreal MCP(`ModelContextProtocol`, `AllToolsets` 플러그인), Epic Claude Code 플러그인, `UnrealEngine.gitignore`, `*.uasset`·`*.umap` LFS | 실험 기능, 인증 계층 없음(루프백 전용), Windows에서 플러그인 SessionStart 훅은 Git Bash 또는 WSL 필요 |
 | 게임(Unity) | `ProjectSettings/ProjectVersion.txt`, `Packages/manifest.json` | Unity AI Assistant 패키지 MCP | Unity 6 이상, Unity Cloud 연결, 구독 필요 |
