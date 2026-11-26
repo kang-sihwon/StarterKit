@@ -27,6 +27,7 @@
 - `앱만`이어도 해당 호스트는 계획표 대상이다. CLI로만 가능한 검증은 미실행으로 남기고 앱에서 사용자가 확인할 항목으로 적는다.
 - 설치된 플러그인은 `codex plugin list`로 확인한다. 이미 켜진 번들 플러그인(예: 문서 분야의 `documents`·`pdf`·`spreadsheets`·`presentations`)은 `reuse` 후보다. Claude는 세션의 스킬 목록에 이미 보이는 계정·플러그인 스킬을 `reuse` 후보로 본다. 데스크톱 앱 계정에 보이는 스킬이 CLI에도 있다고 가정하지 않고, 확인한 화면을 계획표에 적는다.
 - 위 감지 순서의 전체 경로는 Windows 기본 설치에서 관찰한 예다. 다른 위치에 설치됐을 수 있으므로 없다고 단정하기 전에 레지스트리 PATH를 함께 본다.
+- 프로젝트 런타임(가상환경, `node_modules`)이 호스트마다 실행되는지 따로 확인한다. Windows의 Codex 샌드박스(`workspace-write`)에서는 프로젝트 `.venv\Scripts\python.exe`가 "Unable to create process"로 실행되지 않고 `python`도 PATH에 없는 사례가 있었다(2026-11-26). 이때 Codex는 Node 라이브러리나 번들 플러그인으로 대신하게 하고, 그 사실을 `Docs/Project.md`에 적는다.
 - `winget list`처럼 처음 실행 시 약관 동의를 묻는 명령은 비대화형 셸에서 쓰지 않는다. 동의는 사용자가 한다.
 
 ## 승인 장치의 한계

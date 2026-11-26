@@ -48,7 +48,7 @@
 - 찾을 것: `npm install`·`require(...)`의 Node 패키지, `pip install`·`import`의 Python 모듈, 외부 실행 파일(예: `soffice`, `pandoc`, `pdftoppm`), 스킬이 부르는 Python·Node 인터프리터
 - "preinstalled", "이미 설치됨" 같은 문구는 스킬 작성자의 실행 환경(예: 클라우드 샌드박스) 기준일 수 있다. 이 PC에서 `node -e "require('pkg')"`, `python -c "import mod"`, `<도구> --version`으로 직접 확인한다.
 - 없는 런타임은 계획표에 따로 행을 둔다. 프로젝트 안에 고정 파일로 설치(`create`)하거나, 건너뛰면(`skip`) 그 스킬의 어떤 기능이 동작하지 않는지 적는다.
-- 프로젝트에 만든 가상환경을 스킬이 쓰지 않으면(스킬이 시스템 인터프리터로 실행) 그 사실을 적고, 스킬용 런타임과 증명용 런타임을 구분한다.
+- 프로젝트에 만든 가상환경을 스킬이 쓰지 않으면(스킬이 시스템 인터프리터로 실행) 그 사실을 적고, 스킬용 런타임과 증명용 런타임을 구분한다. 활성화 방법(예: `.venv\Scripts\Activate.ps1`)은 새 세션이 읽는 `Docs/Project.md`에 적는다.
 - 스킬이 실행 중에 스스로 설치할 수 있는 패키지(예: `require`가 실패하면 `npm install`)는 그 결과물(`node_modules/` 등)이 생길 위치와 Git 제외 여부를 미리 정한다.
 
 ### 건너뛰기를 권할 때
