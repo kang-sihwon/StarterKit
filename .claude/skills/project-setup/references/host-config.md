@@ -27,7 +27,10 @@
 - `앱만`이어도 해당 호스트는 계획표 대상이다. CLI로만 가능한 검증은 미실행으로 남기고 앱에서 사용자가 확인할 항목으로 적는다.
 - 설치된 플러그인은 `codex plugin list`로 확인한다. 이미 켜진 번들 플러그인(예: 문서 분야의 `documents`·`pdf`·`spreadsheets`·`presentations`)은 `reuse` 후보다. Claude는 세션의 스킬 목록에 이미 보이는 계정·플러그인 스킬을 `reuse` 후보로 본다. 데스크톱 앱 계정에 보이는 스킬이 CLI에도 있다고 가정하지 않고, 확인한 화면을 계획표에 적는다.
 - 위 감지 순서의 전체 경로는 Windows 기본 설치에서 관찰한 예다. 다른 위치에 설치됐을 수 있으므로 없다고 단정하기 전에 레지스트리 PATH를 함께 본다.
-- 프로젝트 런타임(가상환경, `node_modules`)이 호스트마다 실행되는지 따로 확인한다. Windows의 Codex 샌드박스(`workspace-write`)에서는 프로젝트 `.venv\Scripts\python.exe`가 "Unable to create process"로 실행되지 않고 `python`도 PATH에 없는 사례가 있었다(2026-11-26). 이때 Codex는 Node 라이브러리나 번들 플러그인으로 대신하게 하고, 그 사실을 `Docs/Project.md`에 적는다.
+- 프로젝트 런타임(가상환경, `node_modules`)이 호스트마다 실행되는지 따로 확인한다. Windows의 Codex `[windows] sandbox = "elevated"`는 명령을 별도 로컬 계정(`CodexSandboxOffline`, 그룹 `CodexSandboxUsers`)으로 실행한다. 이 계정은 작업 폴더에는 쓰기 권한이 있지만 사용자 프로필 아래 설치(예: Python 설치 관리자의 `%LOCALAPPDATA%\Python\pythoncore-*`)에는 권한이 없을 수 있다. 그러면 venv 런처가 기준 인터프리터를 띄우지 못해 `.venv\Scripts\python.exe`가 "Unable to create process"(액세스 거부)로 실패하고, `python`도 찾지 못한다(2026-11-26 확인).
+  - 확인: Codex 샌드박스 안에서 `whoami`와 기준 인터프리터 직접 실행, 그리고 바깥에서 `icacls <기준 인터프리터 폴더>`.
+  - 해결 후보(보안 설정 변경이므로 계획표 행으로 올려 승인받는다): ① `icacls "<설치 루트>" /grant "CodexSandboxUsers:(OI)(CI)(RX)"`로 읽기·실행만 부여(변경 전 `icacls /save`로 백업, 되돌리기 `/remove:g CodexSandboxUsers`) ② 모든 사용자용 위치에 설치한 Python으로 venv를 다시 만들기 ③ 해결하지 않고 Codex는 Node·번들 플러그인을 쓰게 하기. 고른 방법과 되돌리는 법을 `Docs/Project.md`와 `Docs/Setup.md`에 적는다.
+  - 샌드박스를 `unelevated`로 바꾸는 방법은 격리를 약하게 하므로 제안하지 않는다.
 - `winget list`처럼 처음 실행 시 약관 동의를 묻는 명령은 비대화형 셸에서 쓰지 않는다. 동의는 사용자가 한다.
 
 ## 승인 장치의 한계
