@@ -6,3 +6,4 @@
 - [Verification](Verification.md): 실행 레시피와 증거
 - [Decision](Decision.md): 중요한 대안과 결정
 - [Work](Work.md): 다음 세션의 재개 지점
+- [Setup](Setup.md): project-setup의 셋업 기록

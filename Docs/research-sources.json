@@ -301,5 +301,26 @@
         ]
       }
     ]
+  },
+  "setupResearch": {
+    "checkedOn": "2026-11-26",
+    "scope": "Setup meta-tools, skill/plugin/MCP directories and domain tools for project-setup; summary in Docs/SetupResearch.md.",
+    "urls": [
+      "https://registry.modelcontextprotocol.io/v0.1/servers?search=figma&version=latest",
+      "https://github.com/anthropics/claude-plugins-official/blob/main/.claude-plugin/marketplace.json",
+      "https://github.com/openai/plugins/blob/main/.agents/plugins/marketplace.json",
+      "https://github.com/openai/skills",
+      "https://learn.chatgpt.com/docs/build-skills",
+      "https://learn.chatgpt.com/docs/extend/mcp?surface=cli",
+      "https://code.claude.com/docs/en/memory",
+      "https://code.claude.com/docs/en/mcp",
+      "https://skills.sh/api/search?q=setup",
+      "https://www.claudepluginhub.com/api/plugins?q=unreal",
+      "https://smithery.ai/future",
+      "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-mcp-in-unreal-editor",
+      "https://github.com/EpicGames/unreal-engine-skills-for-claude-code-plugin",
+      "https://www.remotion.dev/docs/license/faq",
+      "https://github.com/ssaarthakk/dev-setup"
+    ]
   }
 }

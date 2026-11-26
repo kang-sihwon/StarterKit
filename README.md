@@ -42,6 +42,10 @@ python Tools/kit.py check
 
 > 이 프로젝트의 AGENTS.md, Docs/Project.md와 작업 현황을 읽어 줘. 사용할 수 있는 dev-* 스킬과 아직 정하지 않은 항목을 확인하고, 내가 준 정보로 프로젝트 설정을 채워 줘. 목표는 [만들고 싶은 것]이고 현재 제약은 [알고 있는 제약]이야. 아직 모르는 것은 미정으로 남겨 줘.
 
+프로젝트에 맞는 스킬·플러그인·MCP·저장소 설정까지 맞추려면 `project-setup`을 쓴다. 상태와 분야를 판단하고, 필요한 질문을 한 번에 묻고, 공식 출처를 조사해 계획표 하나로 승인받은 뒤 그 항목만 적용하고 실제 명령으로 검증한다. 결과는 `Docs/Setup.md`에 남는다.
+
+> project-setup으로 이 프로젝트를 셋팅해 줘. Unreal 5.8로 만드는 3인 팀 액션 게임이고 Windows에서 작업해. 필요한 스킬·MCP·Git 설정을 조사해서 계획표로 먼저 보여 줘.
+
 | 문서 | 처음 기록할 내용 | 이후 갱신 시점 |
 |---|---|---|
 | [Project](Docs/Project.md) | 목적·사용자·첫 사용 흐름·범위·제약 | 스택·환경·실행 명령을 실제로 정하거나 확인했을 때 |
@@ -142,6 +146,7 @@ python Tools/kit.py check
 | `.agents/skills/`, `.claude/skills/` | 스킬 정본과 동일한 Claude 사본 |
 | [작업 흐름](Docs/Workflow.md) | 작업 크기별 진입점, 단계와 완료 기준 |
 | [아이디어 기획](Docs/Ideation.md) | 대화로 목적·최소 범위 구체화, 가정·정정·설계 전환 |
+| [셋업 도구 조사](Docs/SetupResearch.md) | project-setup의 탐색 출처·채택·배제 근거 |
 | [스킬 통합 조사](Docs/AgentToolingResearch.md) | 7개 모음 비교·출처·채택 및 조정 이유 |
 | [전체 재검토](Docs/ReviewAudit.md) | 누락·충돌·도구 결함과 보완 결과 |
 | [실제 행동 평가](Docs/BehaviorEvaluation.md) | 기본 8개 시나리오와 보완 후 3개 독립 재시험 |

@@ -13,6 +13,7 @@
 | 반복 오류와 강제 수단 | [Learning](Learning.md) |
 | 스킬 작성·변경·행동 평가 | [SkillMaintenance](SkillMaintenance.md) |
 | MCP·플러그인·설정 | [Tooling](Tooling.md) |
+| 새 프로젝트 초기 셋팅의 출처·채택 근거 | [SetupResearch](SetupResearch.md) |
 | 새 호스트 세션의 스킬·MCP 실제 검증 | [HostValidation](HostValidation.md) |
 | 7개 모음 조사와 통합 근거 | [AgentToolingResearch](AgentToolingResearch.md) |
 | 결정 | [Decisions](Decisions.md) |
