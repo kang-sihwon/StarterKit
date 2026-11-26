@@ -19,7 +19,7 @@
 | 분야 | 명령·확인 | 기대 결과 |
 |---|---|---|
 | 코드 | 프로젝트의 테스트·린트·빌드 명령 | 종료 코드 0. 테스트가 없으면 "제품 검증 없음"으로 기록 |
-| 문서 | 형식마다 샘플 생성 후 다시 읽기(예: python-docx·openpyxl·python-pptx·pypdf), 가능하면 변환·렌더(예: `soffice --headless --convert-to pdf`) | 형식마다 내용 단언 통과, 렌더 결과 페이지가 비어 있지 않음 |
+| 문서 | 형식마다 샘플 생성 후 다시 읽기(예: python-docx·openpyxl·python-pptx·pypdf), 가능하면 변환·렌더(예: `soffice --headless --convert-to pdf`) | 형식마다 내용 단언 통과, 렌더 결과 페이지가 비어 있지 않음, `git check-ignore -v '~$a.docx'`가 제외됨을 보임 |
 | Unreal | `.uproject`의 `Plugins[]`에 MCP 플러그인 활성, 에디터에서 서버 시작 후 `127.0.0.1:8000/mcp` 응답, `git lfs ls-files`, `git log --diff-filter=A --format=%h -- .gitattributes`가 첫 에셋 커밋보다 앞섬 | MCP 도구 목록 응답, 에셋이 LFS 포인터로 추적됨 |
 | Unity | `ProjectVersion.txt`의 버전, `Packages/manifest.json`의 AI Assistant 패키지 | 지원 버전·패키지 존재, MCP 응답 |
 | Godot | `godot --version`, 헤드리스 실행 | 버전 출력, 프로젝트 로드 오류 없음 |
